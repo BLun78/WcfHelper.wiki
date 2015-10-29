@@ -23,8 +23,13 @@ The [[MockErrorClientInvoker]] is a mock of [[IClientInvoker]]. You can harder y
 ##Testing
 All features are proved of unittests.
 
+##Download
+You can get it on [Nuget.org](https://www.nuget.org/) and [Symbolsource.org](http://www.symbolsource.org/).
+* Nuget: [WcfHelper](https://github.com/BLun78/WcfHelper)
+* Symbolsource.org: [WcfHelper](https://github.com/BLun78/WcfHelper)
+
 ##to my person
-I am an It-Consultion for .NET. I'm working now in SOA-Projekts. 
+I am an It-Consultant for .NET. I'm working now in SOA-Projekts. 
 I write Software over 17 years and my name is Björn Lundström (Bjoern Lundstroem).
 
 ##License 
