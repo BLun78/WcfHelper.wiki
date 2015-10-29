@@ -30,7 +30,7 @@ You can get it on [Nuget.org](https://www.nuget.org/) and [Symbolsource.org](htt
 
 ##to my person
 I am an It-Consultant for .NET. I'm working now in SOA-Projekts. 
-I write Software over 17 years and my name is Björn Lundström (Bjoern Lundstroem).
+I write Software over 17 years and my name is [Björn Lundström](https://github.com/BLun78) (Bjoern Lundstroem).
 
 ##License 
 The MIT License (MIT) Copyright (c) 2015 Björn Lundström
