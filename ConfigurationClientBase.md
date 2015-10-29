@@ -18,17 +18,21 @@ Simple using with the default Example of Visualstudio.
     /// <summary>
     /// Example 4 - using a wcf service referenc generatet Interface
     /// </summary>
-    public class Service1ClientDemo4 : ConfigurationClientBase<IService1>, IService1
+    public class Service1ClientDemo4 : 
+                 ConfigurationClientBase<IService1>, IService1
     {
         public Service1ClientDemo4() : base()
         {
         }
 
         /// <summary>
-        /// Default endpoint configuration name, used for finding the default EndpointName per Reflection
-        /// it can be a static/const field, static Property or static Basetype.Property (only one inheritance)
+        /// Default endpoint configuration name, used for 
+        /// finding the default EndpointName per Reflection
+        /// it can be a static/const field, static Property 
+        /// or static Basetype.Property (only one inheritance)
         /// </summary>
-        public const string DefaultEndpointConfigurationName = @"BasicHttpBinding_IService1_ServiceReference";
+        public const string DefaultEndpointConfigurationName 
+               = @"BasicHttpBinding_IService1_ServiceReference";
 
         public string GetData(int value)
         {
@@ -45,9 +49,11 @@ Simple using with the default Example of Visualstudio.
             return this.Channel.GetDataUsingDataContract(composite);
         }
 
-        public async Task<CompositeType> GetDataUsingDataContractAsync(CompositeType composite)
+        public async Task<CompositeType> 
+               GetDataUsingDataContractAsync(CompositeType composite)
         {
-            return await this.Channel.GetDataUsingDataContractAsync(composite);
+            return await 
+               this.Channel.GetDataUsingDataContractAsync(composite);
         }
     }
 ```
