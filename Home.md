@@ -6,4 +6,7 @@ The WcfHelper.Mock wouled help us for unit testing.
 
 ##Feature
 * [[ConfigurationClientBase]]
-* [[ClientBaseInvoker]]
+* [[ClientInvoker]] wich implement [[IClientInvoker]]
+* Mock: [[MockErrorClientInvoker]]
+* Mock: [[OperationContextMock]]
+* Mock: [[WebOperationContextMock]]
