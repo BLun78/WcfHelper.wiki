@@ -5,47 +5,47 @@
 
 ##Example for IoC/DI
 ```c#
-    using WcfHelper;
-    using WcfHelper.Mock;
+using WcfHelper;
+using WcfHelper.Mock;
 
-    class Program
+class Program
+{
+    // IoC/DI Container 
+    private static Container container = new Container();
+
+    static void Main(string[] args)
     {
-        // IoC/DI Container 
-        private static Container container = new Container();
-
-        static void Main(string[] args)
-        {
-            var resultData = string.Empty;
+        var resultData = string.Empty;
 
 
-            // Register Container
-            Register();
+        // Register Container
+        Register();
 
-            // resolve DI
-            IClientInvoker<IService1, Service1Client> client
-                = container.GetInstance<IClientInvoker<IService1, Service1Client>>();
+        // resolve DI
+        IClientInvoker<IService1, Service1Client> client
+            = container.GetInstance<IClientInvoker<IService1, Service1Client>>();
 
-            //invoke Request
-            bool requestResult = client.InvokeRequest(
-                                    (clientBase) =>
-                                        {
-                                            //do service request
-                                            resultData = clientBase.GetData(666);
+        //invoke Request
+        bool requestResult = client.InvokeRequest(
+                                (clientBase) =>
+                                    {
+                                        //do service request
+                                        resultData = clientBase.GetData(666);
 
-                                            return !string.IsNullOrWhiteSpace(resultData);
-                                        });
+                                        return !string.IsNullOrWhiteSpace(resultData);
+                                    });
                 
-            Console.WriteLine(requestResult);
-        }
-
-        public static void Register()
-        {
-            container.Register<IClientInvoker<IService1, Service1Client>,
-                               ClientInvoker<IService1, Service1Client>>();
-
-            container.Register<IClientInvoker<IService2, Service2Client>,
-                               MockErrorClientInvoker<IService2, Service2Client>>();
-        }
+        Console.WriteLine(requestResult);
     }
+
+    public static void Register()
+    {
+        container.Register<IClientInvoker<IService1, Service1Client>,
+                            ClientInvoker<IService1, Service1Client>>();
+
+        container.Register<IClientInvoker<IService2, Service2Client>,
+                            MockErrorClientInvoker<IService2, Service2Client>>();
+    }
+}
 ```
 
