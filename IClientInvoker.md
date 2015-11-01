@@ -6,7 +6,6 @@
 ##Example for IoC/DI
 ```c#
 using WcfHelper;
-using WcfHelper.Mock;
 
 class Program
 {
