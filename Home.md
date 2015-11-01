@@ -25,8 +25,8 @@ All features are proved of unittests.
 
 ##Download
 You can get it on [Nuget.org](https://www.nuget.org/) and [Symbolsource.org](http://www.symbolsource.org/).
-* Nuget: [WcfHelper](https://github.com/BLun78/WcfHelper)
-* Symbolsource.org: [WcfHelper](https://github.com/BLun78/WcfHelper)
+* Nuget: [WcfHelper](https://www.nuget.org/packages/Blun.WcfHelper) und  [WcfHelper.Mock](https://www.nuget.org/packages/Blun.WcfHelper.Mock)
+* Symbolsource.org: [Symbolsource.org](http://www.symbolsource.org/)
 
 ##to my person
 I am an It-Consultant for .NET. I'm working now in SOA-Projekts. 
