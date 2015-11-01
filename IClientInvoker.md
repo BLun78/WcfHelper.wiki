@@ -44,7 +44,7 @@ class Program
                             ClientInvoker<IService1, Service1Client>>();
 
         container.Register<IClientInvoker<IService2, Service2Client>,
-                            MockErrorClientInvoker<IService2, Service2Client>>();
+                            ClientInvoker<IService2, Service2Client>>();
     }
 }
 ```
