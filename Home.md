@@ -11,6 +11,9 @@ for this situation you need WcfHelper. The WcfHelper helps you with working with
 * Mock: [[OperationContextMock]]
 * Mock: [[WebOperationContextMock]]
 
+##Demo
+It is a [demo project](https://github.com/BLun78/WcfHelper/tree/master/src/Demo). I depends on [WcfHelper](https://github.com/BLun78/WcfHelper). It is an examplo how do you use WcfHelper.
+
 ###[[ConfigurationClientBase]]
 With a [[ConfigurationClientBase]] you can develop your ClientProxy like a componet with included configuration. You can use the GlobalAssembly.config (web.config / \*.exe.config), but although  you can use the Assembly.config (\*.dll.config). The default for reading configuration is: read the Assembly.config and then make a fallback to the GlobalAssembly.config for looking a ClientEndpointConfiguration. 
 
