@@ -27,13 +27,13 @@ class Program
 
         //invoke Request
         bool requestResult = client.InvokeRequest(
-                                (clientBase) =>
-                                    {
-                                        //do service request
-                                        resultData = clientBase.GetData(666);
+                        (clientBase) =>
+                            {
+                                //do service request
+                                resultData = clientBase.GetData(666);
 
-                                        return !string.IsNullOrWhiteSpace(resultData);
-                                    });
+                                return !string.IsNullOrWhiteSpace(resultData);
+                            });
                 
         Console.WriteLine(requestResult);
     }
