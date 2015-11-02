@@ -1,8 +1,8 @@
 #Welcome to the WcfHelper wiki!
 
 ##Introduction
-In a SOA area you wouled have a lot of Micro-Services. Every service represent one Client-Configuration. 
-for this situation you need WcfHelper. The WcfHelper helps you with working with so much configurations. The idea is one ClientProxy is develop by one Asselmby with one app.config as one component.
+In a SOA area you wouled have a lot of Micro-Services. Every service represent one client configuration. 
+For this situation you need WcfHelper. The WcfHelper helps you with working with so much configurations. The idea is one ClientProxy is develop by one Assembly with one app.config as one component.
 
 ###Feature
 * [[ConfigurationClientBase]]
